@@ -1,0 +1,40 @@
+TASK 1: Harris Corner Detection Results
+==================================================
+
+Default Parameters Used:
+  k = 0.04
+  window_size = 5
+  sigma = 1.0
+  nms_size = 3
+  threshold_ratio = 0.01
+
+--------------------------------------------------
+Keypoint Counts per Image:
+--------------------------------------------------
+  building_1: 2717 keypoints
+  building_2: 835 keypoints
+  building_3: 310 keypoints
+  roma_1: 4775 keypoints
+  roma_2: 8412 keypoints
+
+--------------------------------------------------
+Parameter Study (on building_1):
+--------------------------------------------------
+
+K parameter effect:
+  k=0.02: 2822 keypoints
+  k=0.04: 2717 keypoints
+  k=0.06: 2660 keypoints
+  k=0.08: 2610 keypoints
+
+Threshold effect:
+  threshold=0.001: 7289 keypoints
+  threshold=0.01: 2717 keypoints
+  threshold=0.05: 956 keypoints
+  threshold=0.1: 538 keypoints
+
+Window size effect:
+  window_size=3: 2981 keypoints
+  window_size=5: 2717 keypoints
+  window_size=7: 2716 keypoints
+  window_size=9: 2716 keypoints

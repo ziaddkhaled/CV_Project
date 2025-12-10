@@ -1,0 +1,89 @@
+TASK 2: SIFT Keypoint Detection Results
+==================================================
+
+Default Parameters Used:
+  n_features = 0 (no limit)
+  n_octave_layers = 3
+  contrast_threshold = 0.04
+  edge_threshold = 10
+  sigma = 1.6
+
+--------------------------------------------------
+Results per Image:
+--------------------------------------------------
+
+building_1:
+  Keypoint count: 11083
+  Scale min: 1.80
+  Scale max: 249.33
+  Scale mean: 3.48
+  Orientation distribution:
+    0-45°: 1136
+    45-90°: 1444
+    90-135°: 1656
+    135-180°: 1013
+    180-225°: 1126
+    225-270°: 1637
+    270-315°: 1912
+    315-360°: 1159
+
+building_2:
+  Keypoint count: 6624
+  Scale min: 1.80
+  Scale max: 207.28
+  Scale mean: 5.03
+  Orientation distribution:
+    0-45°: 512
+    45-90°: 1235
+    90-135°: 493
+    135-180°: 652
+    180-225°: 464
+    225-270°: 1768
+    270-315°: 745
+    315-360°: 755
+
+building_3:
+  Keypoint count: 3687
+  Scale min: 1.80
+  Scale max: 194.94
+  Scale mean: 5.92
+  Orientation distribution:
+    0-45°: 325
+    45-90°: 528
+    90-135°: 338
+    135-180°: 374
+    180-225°: 407
+    225-270°: 754
+    270-315°: 573
+    315-360°: 388
+
+roma_1:
+  Keypoint count: 9859
+  Scale min: 1.80
+  Scale max: 438.54
+  Scale mean: 4.30
+  Orientation distribution:
+    0-45°: 1405
+    45-90°: 1331
+    90-135°: 1044
+    135-180°: 1149
+    180-225°: 1218
+    225-270°: 1432
+    270-315°: 1182
+    315-360°: 1098
+
+roma_2:
+  Keypoint count: 30052
+  Scale min: 1.80
+  Scale max: 603.25
+  Scale mean: 3.57
+  Orientation distribution:
+    0-45°: 4484
+    45-90°: 3564
+    90-135°: 3256
+    135-180°: 3675
+    180-225°: 3880
+    225-270°: 3868
+    270-315°: 3573
+    315-360°: 3752
+
